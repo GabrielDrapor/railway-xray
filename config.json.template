@@ -1,7 +1,7 @@
 {
   "inbounds": [{
     "port": PORT_PLACEHOLDER,
-    "protocol": "vless",
+    "protocol": "vmess",
     "settings": {
       "clients": [{"id": "UUID_PLACEHOLDER", "level": 0}],
       "decryption": "none"
